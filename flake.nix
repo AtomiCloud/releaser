@@ -8,7 +8,7 @@
     # registry
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixpkgs-2605.url = "github:NixOS/nixpkgs/4382ed2b7a6839d4280a9b386db49cbc5907414d";
-    atomipkgs.url = "github:AtomiCloud/nix-registry/v3";
+    atomipkgs.url = "github:AtomiCloud/nix-registry/v6";
   };
   outputs =
     {
