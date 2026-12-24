@@ -84,7 +84,7 @@ jobs:
             runs_on: '["ubuntu-24.04-arm"]'
           - target: darwin-arm64
             binary: releaser-darwin-arm64
-            runs_on: '["macos-14"]'
+            runs_on: '["macos-15"]'
     uses: ./.github/workflows/⚡reusable-smoke.yaml
     secrets: inherit
     with:
